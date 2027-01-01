@@ -1,0 +1,22 @@
+Tisztelt Címzett!
+
+A(z) @TITLE@ wiki @PAGE@ c. szócikkében
+egy új visszahivatkozás lett létrehozva. Ez az alábbi címen
+található meg:
+@PAGEURL@
+
+Dátum:    @DATE@
+Webcím:   @URL@
+
+Kivonat:
+--------------------------------------------------------
+@TEXT@
+--------------------------------------------------------
+
+A naplózásról történő leiratkozáshoz jelentkezzen be a wikibe,
+majd kattintson az alábbi hivatkozásra:
+@UNSUBSCRIBE@
+
+--
+Ezt az e-mailt az alábbi címen található DokuWiki hozta létre:
+@DOKUWIKIURL@
